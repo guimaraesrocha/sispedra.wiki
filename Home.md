@@ -1,8 +1,7 @@
 # Pré Requisitos
-Servidor WEB Apache
-PHP 5.6.X
-Banco de Dados: MySQL ou MariaDB
-Navegador WEB
+* Apache
+* PHP 5.6.X
+* MySQL
 
 # Instalação
 * LINUX
